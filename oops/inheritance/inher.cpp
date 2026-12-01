@@ -18,3 +18,9 @@ int main(){                             //private>protected>public
     s1.name="prashi";
     a1.application_num=20;       //can't access bcz it's private      
 }
+
+//Single	One parent → one child	Person → Student
+//Multilevel	Parent → child → grandchild	Person → Student → Graduate
+//Multiple	Multiple parents → one child	Camera + Phone → SmartPhone
+//Hierarchical	One parent → multiple children	Person → Student, Teacher
+//Hybrid	Combination of multiple types	Combined inheritance structures
