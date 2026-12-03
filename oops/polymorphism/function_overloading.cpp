@@ -1,9 +1,10 @@
+//compile time overloading type1 --> function overloading
 #include<bits/stdc++.h>
 using namespace std;
 
 class Area{
     public:
-    double calculateArea(double rad){
+    double calculateArea(double rad){   //function overloading
         return 3.14*rad*rad;
     }
     int calculateArea(int l,int b){
